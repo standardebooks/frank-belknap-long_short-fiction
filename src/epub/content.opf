@@ -113,6 +113,9 @@
 		<!-- Young Man with a Trumpet - Fantastic Universe, 1956-02 -->
 		<dc:source>https://www.gutenberg.org/ebooks/77664</dc:source>
 		<dc:source>https://archive.org/details/Fantastic_Universe_v05n01_1956-02</dc:source>
+		<!-- The Spectacles - Fantastic Universe, 1956-04 -->
+		<dc:source>https://www.gutenberg.org/ebooks/79339</dc:source>
+		<dc:source>https://archive.org/details/Fantastic_Universe_v05n03_1956-04</dc:source>
 		<meta property="schema:wordCount">107560</meta>
 		<meta property="schema:educationalLevel">74.9</meta>
 		<link href="https://en.wikipedia.org/wiki/Frank_Belknap_Long#Novels_&amp;_Short_Stories" rel="schema:sameAs"/>
@@ -190,6 +193,7 @@
 		<item href="text/the-mississippi-saucer.xhtml" id="the-mississippi-saucer.xhtml" media-type="application/xhtml+xml"/>
 		<item href="text/the-red-fetish.xhtml" id="the-red-fetish.xhtml" media-type="application/xhtml+xml"/>
 		<item href="text/the-sky-trap.xhtml" id="the-sky-trap.xhtml" media-type="application/xhtml+xml"/>
+		<item href="text/the-spectacles.xhtml" id="the-spectacles.xhtml" media-type="application/xhtml+xml"/>
 		<item href="text/the-timeless-ones.xhtml" id="the-timeless-ones.xhtml" media-type="application/xhtml+xml"/>
 		<item href="text/the-vibration-wasps.xhtml" id="the-vibration-wasps.xhtml" media-type="application/xhtml+xml"/>
 		<item href="text/time-trap.xhtml" id="time-trap.xhtml" media-type="application/xhtml+xml"/>
@@ -222,6 +226,7 @@
 		<itemref idref="two-way-destiny.xhtml"/>
 		<itemref idref="preview.xhtml"/>
 		<itemref idref="young-man-with-a-trumpet.xhtml"/>
+		<itemref idref="the-spectacles.xhtml"/>
 		<itemref idref="colophon.xhtml"/>
 		<itemref idref="uncopyright.xhtml"/>
 	</spine>
